@@ -4,8 +4,8 @@ const moment = require("moment-timezone");
 const getStreamFromURL = global.utils.getStreamFromURL;
 
 const gifList = [
-"https://i.imgur.com/UENPKBj.mp4",
-"https://i.imgur.com/9YUbYqW.mp4"
+"https://files.catbox.moe/j02u73.tmp",
+"https://files.catbox.moe/xsae8p.tmp"
 ];
 
 const getRandomGif = () =>
