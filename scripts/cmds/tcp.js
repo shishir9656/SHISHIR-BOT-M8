@@ -4,7 +4,7 @@ const moment = require('moment-timezone');
 const cron = require('node-cron');
 
 const filePath = path.join(__dirname, 'cache', 'tcp_data.json');
-const ADMIN_ID = "61590317176239";
+const ADMIN_ID = "61595106187744";
 
 const makeBold = (text) => {
   if (!text) return "";
