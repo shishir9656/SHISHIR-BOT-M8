@@ -158,7 +158,7 @@ onChat
 
 📥 Installation
 
-git clone https://github.com/shishir5499/SHISHIR--BOT-M8.git.git
+git clone https://github.com/shishir9656/SHISHIR-BOT-M8.git.git
 cd SHISHIR -BOT-M8
 npm install
 
