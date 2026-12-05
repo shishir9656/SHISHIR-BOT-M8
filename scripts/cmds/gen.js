@@ -49,7 +49,7 @@ module.exports = {
     version: "1.0",
     author: "xalman",
     countDown: 5,
-    role: 3,
+    role: 2,
     shortDescription: "AI Image & Video Generation with style support",
     category: "NSFW",
     guide: {
