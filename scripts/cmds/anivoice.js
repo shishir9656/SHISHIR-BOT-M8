@@ -171,7 +171,7 @@ module.exports = {
       api.unsendMessage(wait.messageID);
 
       return message.reply({
-        body: `🎌 𝐀𝐍𝐈𝐕𝐎𝐈𝐂𝐄 𝐃𝐎𝐍𝐄!\n\n${char.emoji} Character: ${char.name}\n💬 Text: ${text}\n🎙️ Voice: Realistic Neural Voice (No API Key)\n🌍 Web: StreamElements + TTSMaker\n\n🔊 Suno! Ekdom realistic na? 😱\n🤖 Powered by ZYNX AI`,
+        body: `🎌 𝐀𝐍𝐈𝐕𝐎𝐈𝐂𝐄 𝐃𝐎𝐍𝐄!\n\n${char.emoji} Character: ${char.name}\n💬 Text: ${text}\n🎙️ Voice: Realistic Neural Voice (No API Key)\n🌍 Web: StreamElements + TTSMaker\n\n🔊 Suno! Ekdom realistic na? 😱\n🤖 Powered by SHISHIR  AI`,
         attachment: fs.createReadStream(audioPath)
       }, () => fs.unlinkSync(audioPath));
 
