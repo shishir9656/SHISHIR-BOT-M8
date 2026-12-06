@@ -158,7 +158,7 @@ module.exports = {
       api.unsendMessage(wait.messageID);
 
       return message.reply({
-        body: `🪪 𝐈𝐃 𝐂𝐀𝐑𝐃 𝐃𝐎𝐍𝐄!\n\n👤 Name: ${name}\n🆔 Facebook ID: ${fbID}\n💳 Card No: ${serial}\n🩸 Blood: ${blood}\n🏠 Address: ${address}\n🎖️ Title: ${title}\n\n😱 Dekho! Ekdom realistic na?\n⚠️ Eita sudhu Fun er jonno! Asol ID na!\n🤖 ZYNX AI`,
+        body: `🪪 𝐈𝐃 𝐂𝐀𝐑𝐃 𝐃𝐎𝐍𝐄!\n\n👤 Name: ${name}\n🆔 Facebook ID: ${fbID}\n💳 Card No: ${serial}\n🩸 Blood: ${blood}\n🏠 Address: ${address}\n🎖️ Title: ${title}\n\n😱 Dekho! Ekdom realistic na?\n⚠️ Eita sudhu Fun er jonno! Asol ID na!\n🤖 SHISHIR I`,
         attachment: fs.createReadStream(outPath)
       }, () => {
         try { fs.unlinkSync(outPath); fs.unlinkSync(avatarPath); } catch {}
